@@ -220,6 +220,11 @@ reach the emulator.
 - **Frame rate.** At most 30 fps. Higher-frame-rate video is resampled by
   ffmpeg.
 
+## Credits
+
+Written by Claude Opus 5.5 (Anthropic's AI model), working in Claude Code
+with Ladd Spencer, who directed the project and tested it on real hardware.
+
 ## License
 
-Not chosen yet.
+MIT. See [LICENSE](LICENSE).
