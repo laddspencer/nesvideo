@@ -27,7 +27,7 @@ handheld itself and from a Mac over Wi-Fi.
 - Ordered (Bayer) dithering by default, which stays stable from frame to frame
 - A sender written in plain Python (3.7 or newer, standard library only);
   ffmpeg is only needed for video files
-- A built-in demo animation and a self-test that need no video at all
+- A built-in demo animation and a self-test that needs no video at all
 
 There is **no sound** yet.
 
